@@ -1,9 +1,9 @@
 name: pkgtests
 on:
   pull_request:
-    branches: [dev]
+    branches: dev
   push:
-    branches: [dev]
+    branches: dev
 jobs:
   test:
     name: Julia ${{ matrix.version }} - ${{ matrix.os }} - ${{ matrix.arch }}
@@ -11,9 +11,9 @@ jobs:
     strategy:
       matrix:
         version:
-          - '1.5'
-          - '1.6'
-          - '1.7'
+          - '1.10'
+          - '1.11'
+          - '1.12'
         os:
           - ubuntu-latest
           - macOS-latest
